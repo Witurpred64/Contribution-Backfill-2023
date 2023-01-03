@@ -2,3 +2,4 @@
 Commit 1 at 2023-01-03T09:11:36: Implement new loss function for better convergence
 Commit 2 at 2023-01-03T12:32:46: Integrate WandB for experiment tracking
 Commit 3 at 2023-01-03T13:43:06: Refactor neural network architecture for efficiency
+Commit 4 at 2023-01-03T13:59:25: Add unit tests for transformer layers
