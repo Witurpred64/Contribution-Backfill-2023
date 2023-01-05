@@ -14,3 +14,4 @@ Commit 12 at 2023-01-04T18:11:39: Fix edge case in data preprocessing
 Commit 13 at 2023-01-05T09:07:25: Optimize GPU memory usage
 Commit 14 at 2023-01-05T09:48:57: Enhance visualization scripts
 Commit 15 at 2023-01-05T10:04:49: Integrate WandB for experiment tracking
+Commit 16 at 2023-01-05T12:11:30: Update requirements for PyTorch compatibility
