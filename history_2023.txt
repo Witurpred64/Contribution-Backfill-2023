@@ -11,3 +11,4 @@ Commit 9 at 2023-01-04T16:04:47: Fix bias in dataset sampling
 Commit 10 at 2023-01-04T16:06:17: Enhance visualization scripts
 Commit 11 at 2023-01-04T18:08:45: Optimize inference latency
 Commit 12 at 2023-01-04T18:11:39: Fix edge case in data preprocessing
+Commit 13 at 2023-01-05T09:07:25: Optimize GPU memory usage
