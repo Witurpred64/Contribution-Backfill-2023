@@ -33,3 +33,4 @@ Commit 31 at 2023-01-09T17:18:19: Refactor neural network architecture for effic
 Commit 32 at 2023-01-09T19:01:36: Optimize GPU memory usage
 Commit 33 at 2023-01-09T20:19:49: Optimize GPU memory usage
 Commit 34 at 2023-01-09T20:21:53: Update requirements for PyTorch compatibility
+Commit 35 at 2023-01-09T21:35:18: Integrate WandB for experiment tracking
