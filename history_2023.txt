@@ -53,3 +53,4 @@ Commit 51 at 2023-01-11T14:52:22: Add unit tests for transformer layers
 Commit 52 at 2023-01-11T15:22:22: Update requirements for PyTorch compatibility
 Commit 53 at 2023-01-11T17:57:19: Fix bias in dataset sampling
 Commit 54 at 2023-01-11T18:11:58: Update README with performance benchmarks
+Commit 55 at 2023-01-11T18:50:20: Add unit tests for transformer layers
