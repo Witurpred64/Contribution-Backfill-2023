@@ -67,3 +67,4 @@ Commit 65 at 2023-01-12T18:09:57: Integrate WandB for experiment tracking
 Commit 66 at 2023-01-12T18:27:02: Optimize inference latency
 Commit 67 at 2023-01-12T18:30:41: Optimize inference latency
 Commit 68 at 2023-01-12T20:06:01: Integrate WandB for experiment tracking
+Commit 69 at 2023-01-12T20:36:23: Update README with performance benchmarks
