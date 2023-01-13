@@ -70,3 +70,4 @@ Commit 68 at 2023-01-12T20:06:01: Integrate WandB for experiment tracking
 Commit 69 at 2023-01-12T20:36:23: Update README with performance benchmarks
 Commit 70 at 2023-01-12T20:44:21: Improve logging in training loop
 Commit 71 at 2023-01-13T14:38:15: Optimize inference latency
+Commit 72 at 2023-01-13T18:13:48: Enhance visualization scripts
