@@ -86,3 +86,4 @@ Commit 84 at 2023-01-16T21:04:30: Fix bias in dataset sampling
 Commit 85 at 2023-01-18T09:33:46: Add support for multi-GPU training
 Commit 86 at 2023-01-18T15:12:43: Improve logging in training loop
 Commit 87 at 2023-01-18T15:43:22: Clean up notebook experiments
+Commit 88 at 2023-01-18T16:48:32: Update README with performance benchmarks
