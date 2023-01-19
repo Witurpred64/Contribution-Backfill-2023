@@ -89,3 +89,4 @@ Commit 87 at 2023-01-18T15:43:22: Clean up notebook experiments
 Commit 88 at 2023-01-18T16:48:32: Update README with performance benchmarks
 Commit 89 at 2023-01-18T17:47:25: Optimize GPU memory usage
 Commit 90 at 2023-01-18T18:21:57: Optimize inference latency
+Commit 91 at 2023-01-19T11:26:46: Add support for multi-GPU training
