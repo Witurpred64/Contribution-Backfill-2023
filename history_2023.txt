@@ -97,3 +97,4 @@ Commit 95 at 2023-01-19T16:06:06: Improve logging in training loop
 Commit 96 at 2023-01-19T19:39:03: Optimize inference latency
 Commit 97 at 2023-01-19T20:08:03: Integrate WandB for experiment tracking
 Commit 98 at 2023-01-19T20:19:02: Update documentation for model deployment
+Commit 99 at 2023-01-20T10:11:29: Fix edge case in data preprocessing
