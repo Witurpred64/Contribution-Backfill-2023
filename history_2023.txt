@@ -95,3 +95,4 @@ Commit 93 at 2023-01-19T13:40:04: Update documentation for model deployment
 Commit 94 at 2023-01-19T16:03:36: Clean up notebook experiments
 Commit 95 at 2023-01-19T16:06:06: Improve logging in training loop
 Commit 96 at 2023-01-19T19:39:03: Optimize inference latency
+Commit 97 at 2023-01-19T20:08:03: Integrate WandB for experiment tracking
