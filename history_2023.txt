@@ -125,3 +125,4 @@ Commit 123 at 2023-01-30T17:28:18: Optimize inference latency
 Commit 124 at 2023-01-30T20:18:36: Fix edge case in data preprocessing
 Commit 125 at 2023-01-31T15:02:04: Enhance visualization scripts
 Commit 126 at 2023-02-01T10:17:51: Improve logging in training loop
+Commit 127 at 2023-02-01T10:54:18: Update requirements for PyTorch compatibility
