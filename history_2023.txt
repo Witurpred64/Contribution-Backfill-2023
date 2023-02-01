@@ -129,3 +129,4 @@ Commit 127 at 2023-02-01T10:54:18: Update requirements for PyTorch compatibility
 Commit 128 at 2023-02-01T11:18:17: Add unit tests for transformer layers
 Commit 129 at 2023-02-01T12:45:17: Integrate WandB for experiment tracking
 Commit 130 at 2023-02-01T12:55:15: Optimize GPU memory usage
+Commit 131 at 2023-02-01T15:54:37: Update requirements for PyTorch compatibility
