@@ -127,3 +127,4 @@ Commit 125 at 2023-01-31T15:02:04: Enhance visualization scripts
 Commit 126 at 2023-02-01T10:17:51: Improve logging in training loop
 Commit 127 at 2023-02-01T10:54:18: Update requirements for PyTorch compatibility
 Commit 128 at 2023-02-01T11:18:17: Add unit tests for transformer layers
+Commit 129 at 2023-02-01T12:45:17: Integrate WandB for experiment tracking
