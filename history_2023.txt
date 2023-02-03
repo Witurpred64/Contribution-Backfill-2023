@@ -135,3 +135,4 @@ Commit 133 at 2023-02-02T14:05:38: Integrate WandB for experiment tracking
 Commit 134 at 2023-02-02T15:37:17: Fix bias in dataset sampling
 Commit 135 at 2023-02-02T15:59:43: Add unit tests for transformer layers
 Commit 136 at 2023-02-02T20:20:18: Add support for multi-GPU training
+Commit 137 at 2023-02-02T21:17:23: Optimize inference latency
