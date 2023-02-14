@@ -190,3 +190,4 @@ Commit 188 at 2023-02-13T17:10:26: Update requirements for PyTorch compatibility
 Commit 189 at 2023-02-13T19:35:10: Improve logging in training loop
 Commit 190 at 2023-02-13T21:02:44: Integrate WandB for experiment tracking
 Commit 191 at 2023-02-14T13:08:05: Enhance visualization scripts
+Commit 192 at 2023-02-14T14:09:07: Update requirements for PyTorch compatibility
