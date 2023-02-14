@@ -193,3 +193,4 @@ Commit 191 at 2023-02-14T13:08:05: Enhance visualization scripts
 Commit 192 at 2023-02-14T14:09:07: Update requirements for PyTorch compatibility
 Commit 193 at 2023-02-14T14:36:05: Update README with performance benchmarks
 Commit 194 at 2023-02-14T15:10:12: Improve logging in training loop
+Commit 195 at 2023-02-14T16:09:42: Add unit tests for transformer layers
