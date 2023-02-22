@@ -236,3 +236,4 @@ Commit 234 at 2023-02-22T11:57:48: Enhance visualization scripts
 Commit 235 at 2023-02-22T12:01:17: Improve logging in training loop
 Commit 236 at 2023-02-22T12:01:54: Improve logging in training loop
 Commit 237 at 2023-02-22T12:14:03: Implement new loss function for better convergence
+Commit 238 at 2023-02-22T14:09:49: Update requirements for PyTorch compatibility
