@@ -244,3 +244,4 @@ Commit 242 at 2023-02-22T16:35:17: Optimize GPU memory usage
 Commit 243 at 2023-02-22T18:31:06: Optimize inference latency
 Commit 244 at 2023-02-22T18:44:16: Integrate WandB for experiment tracking
 Commit 245 at 2023-02-22T20:13:06: Add support for multi-GPU training
+Commit 246 at 2023-02-22T20:40:14: Update README with performance benchmarks
