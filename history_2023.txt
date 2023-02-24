@@ -251,3 +251,4 @@ Commit 249 at 2023-02-23T17:16:04: Implement new loss function for better conver
 Commit 250 at 2023-02-23T18:41:18: Add unit tests for transformer layers
 Commit 251 at 2023-02-23T20:53:21: Implement new loss function for better convergence
 Commit 252 at 2023-02-23T21:16:38: Improve logging in training loop
+Commit 253 at 2023-02-24T12:40:40: Update README with performance benchmarks
