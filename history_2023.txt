@@ -258,3 +258,4 @@ Commit 256 at 2023-02-24T17:11:21: Integrate WandB for experiment tracking
 Commit 257 at 2023-02-24T18:33:27: Optimize GPU memory usage
 Commit 258 at 2023-02-27T11:18:13: Update requirements for PyTorch compatibility
 Commit 259 at 2023-02-27T11:59:09: Clean up notebook experiments
+Commit 260 at 2023-02-27T14:15:47: Improve logging in training loop
