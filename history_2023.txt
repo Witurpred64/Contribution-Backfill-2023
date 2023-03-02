@@ -288,3 +288,4 @@ Commit 286 at 2023-03-01T16:03:07: Optimize inference latency
 Commit 287 at 2023-03-01T19:32:06: Optimize inference latency
 Commit 288 at 2023-03-01T19:47:09: Add unit tests for transformer layers
 Commit 289 at 2023-03-01T20:43:39: Update requirements for PyTorch compatibility
+Commit 290 at 2023-03-01T21:35:58: Enhance visualization scripts
