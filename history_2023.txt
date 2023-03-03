@@ -299,3 +299,4 @@ Commit 297 at 2023-03-02T19:45:51: Add unit tests for transformer layers
 Commit 298 at 2023-03-03T09:27:33: Clean up notebook experiments
 Commit 299 at 2023-03-03T11:27:48: Update documentation for model deployment
 Commit 300 at 2023-03-03T12:31:08: Add support for multi-GPU training
+Commit 301 at 2023-03-03T12:35:24: Update requirements for PyTorch compatibility
