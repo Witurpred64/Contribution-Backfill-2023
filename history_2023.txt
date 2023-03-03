@@ -297,3 +297,4 @@ Commit 295 at 2023-03-02T12:39:57: Optimize GPU memory usage
 Commit 296 at 2023-03-02T19:39:14: Add support for multi-GPU training
 Commit 297 at 2023-03-02T19:45:51: Add unit tests for transformer layers
 Commit 298 at 2023-03-03T09:27:33: Clean up notebook experiments
+Commit 299 at 2023-03-03T11:27:48: Update documentation for model deployment
