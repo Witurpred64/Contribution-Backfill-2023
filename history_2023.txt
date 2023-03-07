@@ -323,3 +323,4 @@ Commit 321 at 2023-03-07T10:24:21: Add unit tests for transformer layers
 Commit 322 at 2023-03-07T10:55:00: Implement new loss function for better convergence
 Commit 323 at 2023-03-07T12:04:32: Add unit tests for transformer layers
 Commit 324 at 2023-03-07T17:53:46: Integrate WandB for experiment tracking
+Commit 325 at 2023-03-07T18:57:18: Optimize inference latency
