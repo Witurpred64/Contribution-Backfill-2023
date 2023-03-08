@@ -325,3 +325,4 @@ Commit 323 at 2023-03-07T12:04:32: Add unit tests for transformer layers
 Commit 324 at 2023-03-07T17:53:46: Integrate WandB for experiment tracking
 Commit 325 at 2023-03-07T18:57:18: Optimize inference latency
 Commit 326 at 2023-03-07T21:36:12: Optimize GPU memory usage
+Commit 327 at 2023-03-08T09:45:07: Update requirements for PyTorch compatibility
