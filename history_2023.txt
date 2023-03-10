@@ -336,3 +336,4 @@ Commit 334 at 2023-03-08T18:18:15: Fix edge case in data preprocessing
 Commit 335 at 2023-03-08T19:52:35: Improve logging in training loop
 Commit 336 at 2023-03-10T11:12:58: Add support for multi-GPU training
 Commit 337 at 2023-03-10T15:58:15: Integrate WandB for experiment tracking
+Commit 338 at 2023-03-10T18:34:28: Update README with performance benchmarks
