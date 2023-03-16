@@ -353,3 +353,4 @@ Commit 351 at 2023-03-14T18:39:28: Refactor neural network architecture for effi
 Commit 352 at 2023-03-14T19:48:00: Improve logging in training loop
 Commit 353 at 2023-03-14T21:54:38: Optimize GPU memory usage
 Commit 354 at 2023-03-16T09:11:00: Add unit tests for transformer layers
+Commit 355 at 2023-03-16T09:56:11: Add support for multi-GPU training
