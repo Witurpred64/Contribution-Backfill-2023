@@ -368,3 +368,4 @@ Commit 366 at 2023-03-20T13:53:34: Integrate WandB for experiment tracking
 Commit 367 at 2023-03-20T13:54:58: Improve logging in training loop
 Commit 368 at 2023-03-20T15:09:34: Clean up notebook experiments
 Commit 369 at 2023-03-20T15:18:18: Optimize GPU memory usage
+Commit 370 at 2023-03-20T15:49:54: Refactor neural network architecture for efficiency
