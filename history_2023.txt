@@ -366,3 +366,4 @@ Commit 364 at 2023-03-20T11:27:47: Refactor neural network architecture for effi
 Commit 365 at 2023-03-20T12:59:35: Refactor neural network architecture for efficiency
 Commit 366 at 2023-03-20T13:53:34: Integrate WandB for experiment tracking
 Commit 367 at 2023-03-20T13:54:58: Improve logging in training loop
+Commit 368 at 2023-03-20T15:09:34: Clean up notebook experiments
