@@ -374,3 +374,4 @@ Commit 372 at 2023-03-20T17:15:39: Refactor neural network architecture for effi
 Commit 373 at 2023-03-20T20:30:28: Update requirements for PyTorch compatibility
 Commit 374 at 2023-03-23T09:20:32: Add unit tests for transformer layers
 Commit 375 at 2023-03-23T10:54:55: Improve logging in training loop
+Commit 376 at 2023-03-23T15:30:35: Improve logging in training loop
