@@ -385,3 +385,4 @@ Commit 383 at 2023-03-24T10:08:04: Optimize GPU memory usage
 Commit 384 at 2023-03-24T10:38:22: Optimize inference latency
 Commit 385 at 2023-03-24T10:45:11: Optimize inference latency
 Commit 386 at 2023-03-24T11:33:47: Update README with performance benchmarks
+Commit 387 at 2023-03-24T12:21:42: Integrate WandB for experiment tracking
