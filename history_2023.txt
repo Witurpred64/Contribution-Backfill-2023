@@ -381,3 +381,4 @@ Commit 379 at 2023-03-23T17:05:24: Update README with performance benchmarks
 Commit 380 at 2023-03-23T18:34:06: Integrate WandB for experiment tracking
 Commit 381 at 2023-03-23T20:49:04: Improve logging in training loop
 Commit 382 at 2023-03-24T09:56:52: Update README with performance benchmarks
+Commit 383 at 2023-03-24T10:08:04: Optimize GPU memory usage
