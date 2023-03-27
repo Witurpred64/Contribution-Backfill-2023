@@ -396,3 +396,4 @@ Commit 394 at 2023-03-27T09:58:53: Fix bias in dataset sampling
 Commit 395 at 2023-03-27T10:12:23: Optimize inference latency
 Commit 396 at 2023-03-27T11:21:46: Update requirements for PyTorch compatibility
 Commit 397 at 2023-03-27T13:59:35: Enhance visualization scripts
+Commit 398 at 2023-03-27T14:08:46: Integrate WandB for experiment tracking
