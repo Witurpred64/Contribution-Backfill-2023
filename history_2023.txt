@@ -398,3 +398,4 @@ Commit 396 at 2023-03-27T11:21:46: Update requirements for PyTorch compatibility
 Commit 397 at 2023-03-27T13:59:35: Enhance visualization scripts
 Commit 398 at 2023-03-27T14:08:46: Integrate WandB for experiment tracking
 Commit 399 at 2023-03-27T15:18:13: Optimize inference latency
+Commit 400 at 2023-03-27T19:04:36: Optimize inference latency
