@@ -409,3 +409,4 @@ Commit 407 at 2023-03-28T11:28:49: Implement new loss function for better conver
 Commit 408 at 2023-03-28T12:40:03: Improve logging in training loop
 Commit 409 at 2023-03-28T15:29:09: Add unit tests for transformer layers
 Commit 410 at 2023-03-28T16:30:41: Fix edge case in data preprocessing
+Commit 411 at 2023-03-28T17:40:55: Update requirements for PyTorch compatibility
