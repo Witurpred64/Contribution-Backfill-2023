@@ -418,3 +418,4 @@ Commit 416 at 2023-03-29T20:05:32: Update requirements for PyTorch compatibility
 Commit 417 at 2023-03-29T20:32:07: Fix bias in dataset sampling
 Commit 418 at 2023-03-29T21:16:17: Update requirements for PyTorch compatibility
 Commit 419 at 2023-03-30T09:36:25: Optimize inference latency
+Commit 420 at 2023-03-30T09:42:46: Update README with performance benchmarks
