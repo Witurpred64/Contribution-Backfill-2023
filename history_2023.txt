@@ -426,3 +426,4 @@ Commit 424 at 2023-03-30T15:44:40: Integrate WandB for experiment tracking
 Commit 425 at 2023-03-30T16:01:14: Fix edge case in data preprocessing
 Commit 426 at 2023-03-30T16:16:50: Enhance visualization scripts
 Commit 427 at 2023-03-30T17:24:44: Refactor neural network architecture for efficiency
+Commit 428 at 2023-03-30T17:29:22: Update requirements for PyTorch compatibility
