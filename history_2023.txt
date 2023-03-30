@@ -416,3 +416,4 @@ Commit 414 at 2023-03-29T13:16:20: Implement new loss function for better conver
 Commit 415 at 2023-03-29T15:36:12: Integrate WandB for experiment tracking
 Commit 416 at 2023-03-29T20:05:32: Update requirements for PyTorch compatibility
 Commit 417 at 2023-03-29T20:32:07: Fix bias in dataset sampling
+Commit 418 at 2023-03-29T21:16:17: Update requirements for PyTorch compatibility
