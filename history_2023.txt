@@ -454,3 +454,4 @@ Commit 452 at 2023-04-04T10:03:09: Optimize inference latency
 Commit 453 at 2023-04-04T10:56:33: Optimize GPU memory usage
 Commit 454 at 2023-04-04T12:22:07: Add support for multi-GPU training
 Commit 455 at 2023-04-04T17:45:27: Update README with performance benchmarks
+Commit 456 at 2023-04-06T09:43:28: Update requirements for PyTorch compatibility
