@@ -478,3 +478,4 @@ Commit 476 at 2023-04-10T16:15:33: Improve logging in training loop
 Commit 477 at 2023-04-10T16:31:11: Refactor neural network architecture for efficiency
 Commit 478 at 2023-04-10T16:57:16: Update README with performance benchmarks
 Commit 479 at 2023-04-10T17:52:15: Fix edge case in data preprocessing
+Commit 480 at 2023-04-10T18:38:49: Update requirements for PyTorch compatibility
