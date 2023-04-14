@@ -514,3 +514,4 @@ Commit 512 at 2023-04-14T12:23:07: Clean up notebook experiments
 Commit 513 at 2023-04-14T12:47:13: Fix bias in dataset sampling
 Commit 514 at 2023-04-14T14:43:03: Optimize inference latency
 Commit 515 at 2023-04-14T14:56:01: Refactor neural network architecture for efficiency
+Commit 516 at 2023-04-14T15:27:54: Integrate WandB for experiment tracking
