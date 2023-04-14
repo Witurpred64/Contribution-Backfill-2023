@@ -515,3 +515,4 @@ Commit 513 at 2023-04-14T12:47:13: Fix bias in dataset sampling
 Commit 514 at 2023-04-14T14:43:03: Optimize inference latency
 Commit 515 at 2023-04-14T14:56:01: Refactor neural network architecture for efficiency
 Commit 516 at 2023-04-14T15:27:54: Integrate WandB for experiment tracking
+Commit 517 at 2023-04-14T16:57:29: Add unit tests for transformer layers
