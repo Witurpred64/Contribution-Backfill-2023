@@ -505,3 +505,4 @@ Commit 503 at 2023-04-13T18:26:03: Clean up notebook experiments
 Commit 504 at 2023-04-13T19:26:51: Add unit tests for transformer layers
 Commit 505 at 2023-04-13T19:28:19: Enhance visualization scripts
 Commit 506 at 2023-04-13T20:01:38: Optimize inference latency
+Commit 507 at 2023-04-13T21:52:07: Fix bias in dataset sampling
