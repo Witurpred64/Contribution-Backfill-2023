@@ -524,3 +524,4 @@ Commit 522 at 2023-04-17T12:50:56: Update README with performance benchmarks
 Commit 523 at 2023-04-17T13:28:28: Integrate WandB for experiment tracking
 Commit 524 at 2023-04-17T16:17:22: Implement new loss function for better convergence
 Commit 525 at 2023-04-17T16:42:01: Fix bias in dataset sampling
+Commit 526 at 2023-04-17T17:42:20: Clean up notebook experiments
