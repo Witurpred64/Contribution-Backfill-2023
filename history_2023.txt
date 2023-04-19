@@ -528,3 +528,4 @@ Commit 526 at 2023-04-17T17:42:20: Clean up notebook experiments
 Commit 527 at 2023-04-17T18:56:04: Implement new loss function for better convergence
 Commit 528 at 2023-04-19T14:08:50: Add support for multi-GPU training
 Commit 529 at 2023-04-19T15:21:47: Optimize GPU memory usage
+Commit 530 at 2023-04-19T16:58:10: Add unit tests for transformer layers
