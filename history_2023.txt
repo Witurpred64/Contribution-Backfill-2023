@@ -534,3 +534,4 @@ Commit 532 at 2023-04-19T21:33:39: Update documentation for model deployment
 Commit 533 at 2023-04-20T11:27:30: Enhance visualization scripts
 Commit 534 at 2023-04-20T12:31:06: Update requirements for PyTorch compatibility
 Commit 535 at 2023-04-20T12:50:49: Add support for multi-GPU training
+Commit 536 at 2023-04-20T13:22:40: Update requirements for PyTorch compatibility
