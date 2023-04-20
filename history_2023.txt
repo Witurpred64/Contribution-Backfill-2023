@@ -530,3 +530,4 @@ Commit 528 at 2023-04-19T14:08:50: Add support for multi-GPU training
 Commit 529 at 2023-04-19T15:21:47: Optimize GPU memory usage
 Commit 530 at 2023-04-19T16:58:10: Add unit tests for transformer layers
 Commit 531 at 2023-04-19T19:31:32: Enhance visualization scripts
+Commit 532 at 2023-04-19T21:33:39: Update documentation for model deployment
