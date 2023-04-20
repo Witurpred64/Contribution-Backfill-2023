@@ -536,3 +536,4 @@ Commit 534 at 2023-04-20T12:31:06: Update requirements for PyTorch compatibility
 Commit 535 at 2023-04-20T12:50:49: Add support for multi-GPU training
 Commit 536 at 2023-04-20T13:22:40: Update requirements for PyTorch compatibility
 Commit 537 at 2023-04-20T13:30:42: Implement new loss function for better convergence
+Commit 538 at 2023-04-20T13:37:32: Fix bias in dataset sampling
