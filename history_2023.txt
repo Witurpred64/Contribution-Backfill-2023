@@ -542,3 +542,4 @@ Commit 540 at 2023-04-20T20:08:48: Optimize GPU memory usage
 Commit 541 at 2023-04-24T19:03:46: Fix bias in dataset sampling
 Commit 542 at 2023-04-24T20:36:18: Implement new loss function for better convergence
 Commit 543 at 2023-04-26T09:42:41: Add support for multi-GPU training
+Commit 544 at 2023-04-26T17:44:58: Update requirements for PyTorch compatibility
