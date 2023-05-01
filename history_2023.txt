@@ -559,3 +559,4 @@ Commit 557 at 2023-05-01T14:17:43: Implement new loss function for better conver
 Commit 558 at 2023-05-01T14:30:13: Update requirements for PyTorch compatibility
 Commit 559 at 2023-05-01T14:42:40: Add unit tests for transformer layers
 Commit 560 at 2023-05-01T15:43:33: Fix edge case in data preprocessing
+Commit 561 at 2023-05-01T17:17:56: Add unit tests for transformer layers
