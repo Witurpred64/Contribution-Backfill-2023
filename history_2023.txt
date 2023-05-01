@@ -556,3 +556,4 @@ Commit 554 at 2023-04-28T21:34:25: Clean up notebook experiments
 Commit 555 at 2023-05-01T10:27:04: Add unit tests for transformer layers
 Commit 556 at 2023-05-01T12:46:39: Refactor neural network architecture for efficiency
 Commit 557 at 2023-05-01T14:17:43: Implement new loss function for better convergence
+Commit 558 at 2023-05-01T14:30:13: Update requirements for PyTorch compatibility
