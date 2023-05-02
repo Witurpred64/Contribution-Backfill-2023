@@ -563,3 +563,4 @@ Commit 561 at 2023-05-01T17:17:56: Add unit tests for transformer layers
 Commit 562 at 2023-05-01T17:59:24: Integrate WandB for experiment tracking
 Commit 563 at 2023-05-01T20:34:54: Enhance visualization scripts
 Commit 564 at 2023-05-01T20:46:10: Add support for multi-GPU training
+Commit 565 at 2023-05-02T09:13:36: Add unit tests for transformer layers
