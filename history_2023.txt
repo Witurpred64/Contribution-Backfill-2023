@@ -572,3 +572,4 @@ Commit 570 at 2023-05-02T15:15:10: Optimize GPU memory usage
 Commit 571 at 2023-05-02T15:22:16: Optimize inference latency
 Commit 572 at 2023-05-02T15:46:24: Add unit tests for transformer layers
 Commit 573 at 2023-05-02T17:13:35: Integrate WandB for experiment tracking
+Commit 574 at 2023-05-02T20:41:38: Implement new loss function for better convergence
