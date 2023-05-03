@@ -574,3 +574,4 @@ Commit 572 at 2023-05-02T15:46:24: Add unit tests for transformer layers
 Commit 573 at 2023-05-02T17:13:35: Integrate WandB for experiment tracking
 Commit 574 at 2023-05-02T20:41:38: Implement new loss function for better convergence
 Commit 575 at 2023-05-02T21:45:38: Update documentation for model deployment
+Commit 576 at 2023-05-03T09:48:08: Optimize inference latency
