@@ -586,3 +586,4 @@ Commit 584 at 2023-05-03T18:50:34: Enhance visualization scripts
 Commit 585 at 2023-05-03T19:18:57: Update documentation for model deployment
 Commit 586 at 2023-05-03T21:21:47: Update documentation for model deployment
 Commit 587 at 2023-05-03T21:22:33: Optimize GPU memory usage
+Commit 588 at 2023-05-03T21:37:13: Add unit tests for transformer layers
