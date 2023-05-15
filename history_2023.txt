@@ -628,3 +628,4 @@ Commit 626 at 2023-05-12T19:23:42: Enhance visualization scripts
 Commit 627 at 2023-05-12T19:39:09: Enhance visualization scripts
 Commit 628 at 2023-05-15T10:38:00: Integrate WandB for experiment tracking
 Commit 629 at 2023-05-15T12:17:01: Improve logging in training loop
+Commit 630 at 2023-05-15T12:39:02: Improve logging in training loop
