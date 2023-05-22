@@ -665,3 +665,4 @@ Commit 663 at 2023-05-22T13:46:29: Optimize GPU memory usage
 Commit 664 at 2023-05-22T13:52:26: Update README with performance benchmarks
 Commit 665 at 2023-05-22T14:38:57: Update requirements for PyTorch compatibility
 Commit 666 at 2023-05-22T15:49:09: Update README with performance benchmarks
+Commit 667 at 2023-05-22T17:16:43: Update documentation for model deployment
