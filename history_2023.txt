@@ -676,3 +676,4 @@ Commit 674 at 2023-05-23T12:12:15: Improve logging in training loop
 Commit 675 at 2023-05-23T13:25:44: Fix edge case in data preprocessing
 Commit 676 at 2023-05-23T13:38:01: Clean up notebook experiments
 Commit 677 at 2023-05-23T16:59:19: Update README with performance benchmarks
+Commit 678 at 2023-05-23T19:00:36: Fix bias in dataset sampling
