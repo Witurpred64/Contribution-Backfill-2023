@@ -697,3 +697,4 @@ Commit 695 at 2023-05-29T15:11:38: Implement new loss function for better conver
 Commit 696 at 2023-05-29T15:41:19: Update README with performance benchmarks
 Commit 697 at 2023-05-29T18:15:23: Integrate WandB for experiment tracking
 Commit 698 at 2023-05-29T18:47:46: Update README with performance benchmarks
+Commit 699 at 2023-05-29T20:37:16: Update requirements for PyTorch compatibility
