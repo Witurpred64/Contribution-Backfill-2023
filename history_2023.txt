@@ -701,3 +701,4 @@ Commit 699 at 2023-05-29T20:37:16: Update requirements for PyTorch compatibility
 Commit 700 at 2023-05-29T20:37:58: Integrate WandB for experiment tracking
 Commit 701 at 2023-05-30T09:58:49: Clean up notebook experiments
 Commit 702 at 2023-05-30T11:02:41: Improve logging in training loop
+Commit 703 at 2023-05-30T12:05:58: Add unit tests for transformer layers
