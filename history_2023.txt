@@ -711,3 +711,4 @@ Commit 709 at 2023-05-30T17:18:37: Clean up notebook experiments
 Commit 710 at 2023-05-30T17:40:16: Clean up notebook experiments
 Commit 711 at 2023-05-30T21:41:48: Enhance visualization scripts
 Commit 712 at 2023-05-30T21:55:49: Improve logging in training loop
+Commit 713 at 2023-05-31T09:28:55: Fix bias in dataset sampling
