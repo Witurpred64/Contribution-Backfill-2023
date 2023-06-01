@@ -722,3 +722,4 @@ Commit 720 at 2023-05-31T19:43:03: Update README with performance benchmarks
 Commit 721 at 2023-05-31T20:47:53: Optimize GPU memory usage
 Commit 722 at 2023-06-01T09:34:28: Fix bias in dataset sampling
 Commit 723 at 2023-06-01T13:34:38: Update README with performance benchmarks
+Commit 724 at 2023-06-01T13:59:01: Enhance visualization scripts
