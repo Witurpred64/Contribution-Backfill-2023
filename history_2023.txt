@@ -729,3 +729,4 @@ Commit 727 at 2023-06-01T18:54:48: Update documentation for model deployment
 Commit 728 at 2023-06-02T11:05:56: Implement new loss function for better convergence
 Commit 729 at 2023-06-02T13:37:56: Optimize GPU memory usage
 Commit 730 at 2023-06-02T15:12:39: Update documentation for model deployment
+Commit 731 at 2023-06-02T19:38:40: Update requirements for PyTorch compatibility
