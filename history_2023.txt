@@ -750,3 +750,4 @@ Commit 748 at 2023-06-06T18:17:12: Integrate WandB for experiment tracking
 Commit 749 at 2023-06-06T18:48:53: Fix bias in dataset sampling
 Commit 750 at 2023-06-06T18:53:49: Add unit tests for transformer layers
 Commit 751 at 2023-06-06T19:24:56: Clean up notebook experiments
+Commit 752 at 2023-06-06T19:46:59: Enhance visualization scripts
