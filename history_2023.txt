@@ -777,3 +777,4 @@ Commit 775 at 2023-06-12T12:03:22: Update documentation for model deployment
 Commit 776 at 2023-06-12T14:51:45: Improve logging in training loop
 Commit 777 at 2023-06-12T15:44:30: Integrate WandB for experiment tracking
 Commit 778 at 2023-06-12T17:04:13: Fix edge case in data preprocessing
+Commit 779 at 2023-06-12T17:29:02: Optimize GPU memory usage
