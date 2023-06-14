@@ -789,3 +789,4 @@ Commit 787 at 2023-06-13T18:49:22: Update documentation for model deployment
 Commit 788 at 2023-06-13T19:45:11: Fix bias in dataset sampling
 Commit 789 at 2023-06-13T21:56:54: Enhance visualization scripts
 Commit 790 at 2023-06-13T21:58:15: Add support for multi-GPU training
+Commit 791 at 2023-06-14T09:15:10: Update README with performance benchmarks
