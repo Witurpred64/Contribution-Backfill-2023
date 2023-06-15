@@ -794,3 +794,4 @@ Commit 792 at 2023-06-14T10:42:16: Implement new loss function for better conver
 Commit 793 at 2023-06-14T13:10:36: Fix bias in dataset sampling
 Commit 794 at 2023-06-14T15:33:29: Update requirements for PyTorch compatibility
 Commit 795 at 2023-06-15T09:31:16: Clean up notebook experiments
+Commit 796 at 2023-06-15T11:02:08: Update README with performance benchmarks
