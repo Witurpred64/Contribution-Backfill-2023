@@ -796,3 +796,4 @@ Commit 794 at 2023-06-14T15:33:29: Update requirements for PyTorch compatibility
 Commit 795 at 2023-06-15T09:31:16: Clean up notebook experiments
 Commit 796 at 2023-06-15T11:02:08: Update README with performance benchmarks
 Commit 797 at 2023-06-15T12:18:05: Optimize inference latency
+Commit 798 at 2023-06-15T13:59:18: Integrate WandB for experiment tracking
