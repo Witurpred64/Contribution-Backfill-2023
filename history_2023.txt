@@ -803,3 +803,4 @@ Commit 801 at 2023-06-15T16:48:10: Clean up notebook experiments
 Commit 802 at 2023-06-15T17:47:52: Fix bias in dataset sampling
 Commit 803 at 2023-06-15T18:08:05: Improve logging in training loop
 Commit 804 at 2023-06-15T18:58:09: Improve logging in training loop
+Commit 805 at 2023-06-15T20:23:19: Implement new loss function for better convergence
