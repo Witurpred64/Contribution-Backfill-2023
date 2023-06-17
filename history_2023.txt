@@ -814,3 +814,4 @@ Commit 812 at 2023-06-16T17:55:40: Update requirements for PyTorch compatibility
 Commit 813 at 2023-06-16T19:17:55: Fix bias in dataset sampling
 Commit 814 at 2023-06-16T19:22:05: Integrate WandB for experiment tracking
 Commit 815 at 2023-06-16T20:04:16: Optimize inference latency
+Commit 816 at 2023-06-16T21:29:49: Add support for multi-GPU training
