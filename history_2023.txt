@@ -852,3 +852,4 @@ Commit 850 at 2023-06-26T10:31:22: Clean up notebook experiments
 Commit 851 at 2023-06-26T19:47:41: Fix edge case in data preprocessing
 Commit 852 at 2023-06-27T12:48:33: Integrate WandB for experiment tracking
 Commit 853 at 2023-06-27T13:00:23: Fix bias in dataset sampling
+Commit 854 at 2023-06-27T14:27:54: Improve logging in training loop
