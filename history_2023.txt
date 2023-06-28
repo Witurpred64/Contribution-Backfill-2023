@@ -854,3 +854,4 @@ Commit 852 at 2023-06-27T12:48:33: Integrate WandB for experiment tracking
 Commit 853 at 2023-06-27T13:00:23: Fix bias in dataset sampling
 Commit 854 at 2023-06-27T14:27:54: Improve logging in training loop
 Commit 855 at 2023-06-27T20:13:27: Update requirements for PyTorch compatibility
+Commit 856 at 2023-06-27T20:25:45: Add support for multi-GPU training
