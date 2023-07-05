@@ -886,3 +886,4 @@ Commit 884 at 2023-07-05T12:11:01: Update README with performance benchmarks
 Commit 885 at 2023-07-05T12:23:25: Update documentation for model deployment
 Commit 886 at 2023-07-05T14:01:51: Add support for multi-GPU training
 Commit 887 at 2023-07-05T14:53:45: Update requirements for PyTorch compatibility
+Commit 888 at 2023-07-05T16:07:47: Improve logging in training loop
