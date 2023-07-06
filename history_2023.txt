@@ -890,3 +890,4 @@ Commit 888 at 2023-07-05T16:07:47: Improve logging in training loop
 Commit 889 at 2023-07-05T16:51:33: Add support for multi-GPU training
 Commit 890 at 2023-07-05T19:10:51: Update documentation for model deployment
 Commit 891 at 2023-07-05T19:34:16: Integrate WandB for experiment tracking
+Commit 892 at 2023-07-05T20:40:39: Add unit tests for transformer layers
