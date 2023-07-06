@@ -896,3 +896,4 @@ Commit 894 at 2023-07-06T09:42:41: Enhance visualization scripts
 Commit 895 at 2023-07-06T11:08:19: Optimize inference latency
 Commit 896 at 2023-07-06T12:29:55: Fix edge case in data preprocessing
 Commit 897 at 2023-07-06T13:25:41: Optimize inference latency
+Commit 898 at 2023-07-06T16:05:13: Update README with performance benchmarks
