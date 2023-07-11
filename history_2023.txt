@@ -906,3 +906,4 @@ Commit 904 at 2023-07-10T19:29:00: Optimize GPU memory usage
 Commit 905 at 2023-07-10T20:01:19: Add support for multi-GPU training
 Commit 906 at 2023-07-10T20:09:38: Optimize inference latency
 Commit 907 at 2023-07-10T21:58:13: Add unit tests for transformer layers
+Commit 908 at 2023-07-11T14:52:57: Optimize GPU memory usage
