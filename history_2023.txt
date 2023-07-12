@@ -908,3 +908,4 @@ Commit 906 at 2023-07-10T20:09:38: Optimize inference latency
 Commit 907 at 2023-07-10T21:58:13: Add unit tests for transformer layers
 Commit 908 at 2023-07-11T14:52:57: Optimize GPU memory usage
 Commit 909 at 2023-07-11T15:40:48: Clean up notebook experiments
+Commit 910 at 2023-07-12T12:45:13: Update requirements for PyTorch compatibility
