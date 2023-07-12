@@ -911,3 +911,4 @@ Commit 909 at 2023-07-11T15:40:48: Clean up notebook experiments
 Commit 910 at 2023-07-12T12:45:13: Update requirements for PyTorch compatibility
 Commit 911 at 2023-07-12T12:57:59: Optimize GPU memory usage
 Commit 912 at 2023-07-12T13:23:47: Integrate WandB for experiment tracking
+Commit 913 at 2023-07-12T13:38:15: Improve logging in training loop
