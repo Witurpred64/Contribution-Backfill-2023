@@ -928,3 +928,4 @@ Commit 926 at 2023-07-17T17:22:42: Improve logging in training loop
 Commit 927 at 2023-07-17T20:49:12: Update documentation for model deployment
 Commit 928 at 2023-07-17T21:56:36: Implement new loss function for better convergence
 Commit 929 at 2023-07-18T09:08:22: Integrate WandB for experiment tracking
+Commit 930 at 2023-07-18T09:35:58: Integrate WandB for experiment tracking
