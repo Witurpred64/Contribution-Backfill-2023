@@ -925,3 +925,4 @@ Commit 923 at 2023-07-17T15:14:28: Implement new loss function for better conver
 Commit 924 at 2023-07-17T16:59:19: Optimize GPU memory usage
 Commit 925 at 2023-07-17T17:16:29: Fix bias in dataset sampling
 Commit 926 at 2023-07-17T17:22:42: Improve logging in training loop
+Commit 927 at 2023-07-17T20:49:12: Update documentation for model deployment
