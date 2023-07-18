@@ -939,3 +939,4 @@ Commit 937 at 2023-07-18T16:01:51: Fix bias in dataset sampling
 Commit 938 at 2023-07-18T16:14:25: Clean up notebook experiments
 Commit 939 at 2023-07-18T16:44:09: Integrate WandB for experiment tracking
 Commit 940 at 2023-07-18T16:58:53: Fix bias in dataset sampling
+Commit 941 at 2023-07-18T17:34:56: Update README with performance benchmarks
