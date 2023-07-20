@@ -963,3 +963,4 @@ Commit 961 at 2023-07-20T13:41:47: Update README with performance benchmarks
 Commit 962 at 2023-07-20T14:48:41: Update documentation for model deployment
 Commit 963 at 2023-07-20T15:37:11: Implement new loss function for better convergence
 Commit 964 at 2023-07-20T15:59:44: Update documentation for model deployment
+Commit 965 at 2023-07-20T16:32:13: Optimize inference latency
