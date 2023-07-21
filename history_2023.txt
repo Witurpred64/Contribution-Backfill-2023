@@ -976,3 +976,4 @@ Commit 974 at 2023-07-21T14:32:29: Fix edge case in data preprocessing
 Commit 975 at 2023-07-21T16:47:30: Add unit tests for transformer layers
 Commit 976 at 2023-07-21T17:20:10: Integrate WandB for experiment tracking
 Commit 977 at 2023-07-21T18:53:29: Optimize inference latency
+Commit 978 at 2023-07-21T18:57:16: Add unit tests for transformer layers
