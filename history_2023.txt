@@ -965,3 +965,4 @@ Commit 963 at 2023-07-20T15:37:11: Implement new loss function for better conver
 Commit 964 at 2023-07-20T15:59:44: Update documentation for model deployment
 Commit 965 at 2023-07-20T16:32:13: Optimize inference latency
 Commit 966 at 2023-07-20T17:15:30: Add support for multi-GPU training
+Commit 967 at 2023-07-20T20:01:18: Integrate WandB for experiment tracking
