@@ -983,3 +983,4 @@ Commit 981 at 2023-07-21T21:27:33: Implement new loss function for better conver
 Commit 982 at 2023-07-21T21:30:49: Implement new loss function for better convergence
 Commit 983 at 2023-07-25T11:05:54: Clean up notebook experiments
 Commit 984 at 2023-07-25T12:57:24: Optimize GPU memory usage
+Commit 985 at 2023-07-25T13:09:59: Update requirements for PyTorch compatibility
