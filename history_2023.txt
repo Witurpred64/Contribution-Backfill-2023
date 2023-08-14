@@ -1062,3 +1062,4 @@ Commit 1060 at 2023-08-14T10:01:02: Update README with performance benchmarks
 Commit 1061 at 2023-08-14T10:39:54: Optimize GPU memory usage
 Commit 1062 at 2023-08-14T11:35:21: Update requirements for PyTorch compatibility
 Commit 1063 at 2023-08-14T17:02:27: Improve logging in training loop
+Commit 1064 at 2023-08-14T17:49:30: Optimize GPU memory usage
