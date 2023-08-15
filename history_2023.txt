@@ -1068,3 +1068,4 @@ Commit 1066 at 2023-08-14T20:32:46: Implement new loss function for better conve
 Commit 1067 at 2023-08-15T10:45:44: Fix edge case in data preprocessing
 Commit 1068 at 2023-08-15T11:14:31: Add unit tests for transformer layers
 Commit 1069 at 2023-08-15T12:34:29: Fix edge case in data preprocessing
+Commit 1070 at 2023-08-15T14:28:23: Update requirements for PyTorch compatibility
