@@ -1098,3 +1098,4 @@ Commit 1096 at 2023-08-21T16:46:24: Integrate WandB for experiment tracking
 Commit 1097 at 2023-08-21T17:59:01: Optimize inference latency
 Commit 1098 at 2023-08-21T21:17:29: Integrate WandB for experiment tracking
 Commit 1099 at 2023-08-21T21:30:31: Fix edge case in data preprocessing
+Commit 1100 at 2023-08-21T21:30:36: Add unit tests for transformer layers
