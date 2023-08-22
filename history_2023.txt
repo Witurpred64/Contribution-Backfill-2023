@@ -1107,3 +1107,4 @@ Commit 1105 at 2023-08-22T13:53:45: Optimize inference latency
 Commit 1106 at 2023-08-22T14:15:03: Optimize GPU memory usage
 Commit 1107 at 2023-08-22T14:19:48: Optimize GPU memory usage
 Commit 1108 at 2023-08-22T16:24:34: Enhance visualization scripts
+Commit 1109 at 2023-08-22T19:37:51: Update requirements for PyTorch compatibility
