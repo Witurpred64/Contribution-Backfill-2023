@@ -1168,3 +1168,4 @@ Commit 1166 at 2023-08-31T17:12:33: Update README with performance benchmarks
 Commit 1167 at 2023-08-31T19:29:12: Update README with performance benchmarks
 Commit 1168 at 2023-08-31T20:23:13: Add unit tests for transformer layers
 Commit 1169 at 2023-08-31T20:45:22: Improve logging in training loop
+Commit 1170 at 2023-08-31T21:37:23: Update requirements for PyTorch compatibility
