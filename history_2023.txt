@@ -1186,3 +1186,4 @@ Commit 1184 at 2023-09-04T18:43:55: Clean up notebook experiments
 Commit 1185 at 2023-09-04T19:26:20: Optimize GPU memory usage
 Commit 1186 at 2023-09-04T19:44:56: Optimize inference latency
 Commit 1187 at 2023-09-04T20:26:22: Fix edge case in data preprocessing
+Commit 1188 at 2023-09-04T21:43:12: Add unit tests for transformer layers
