@@ -1194,3 +1194,4 @@ Commit 1192 at 2023-09-06T11:38:30: Integrate WandB for experiment tracking
 Commit 1193 at 2023-09-06T14:05:08: Optimize inference latency
 Commit 1194 at 2023-09-06T14:31:54: Add unit tests for transformer layers
 Commit 1195 at 2023-09-06T18:07:26: Add unit tests for transformer layers
+Commit 1196 at 2023-09-06T18:35:24: Optimize GPU memory usage
