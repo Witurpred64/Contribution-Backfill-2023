@@ -1210,3 +1210,4 @@ Commit 1208 at 2023-09-07T20:40:05: Update requirements for PyTorch compatibilit
 Commit 1209 at 2023-09-07T21:04:45: Update documentation for model deployment
 Commit 1210 at 2023-09-07T21:10:37: Add support for multi-GPU training
 Commit 1211 at 2023-09-08T11:49:12: Improve logging in training loop
+Commit 1212 at 2023-09-08T11:50:30: Add unit tests for transformer layers
