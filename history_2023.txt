@@ -1213,3 +1213,4 @@ Commit 1211 at 2023-09-08T11:49:12: Improve logging in training loop
 Commit 1212 at 2023-09-08T11:50:30: Add unit tests for transformer layers
 Commit 1213 at 2023-09-08T14:08:21: Update requirements for PyTorch compatibility
 Commit 1214 at 2023-09-08T17:32:31: Update README with performance benchmarks
+Commit 1215 at 2023-09-08T19:03:25: Update README with performance benchmarks
