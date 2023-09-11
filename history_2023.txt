@@ -1217,3 +1217,4 @@ Commit 1215 at 2023-09-08T19:03:25: Update README with performance benchmarks
 Commit 1216 at 2023-09-11T09:00:49: Improve logging in training loop
 Commit 1217 at 2023-09-11T09:06:56: Update requirements for PyTorch compatibility
 Commit 1218 at 2023-09-11T09:12:14: Implement new loss function for better convergence
+Commit 1219 at 2023-09-11T09:17:43: Add unit tests for transformer layers
