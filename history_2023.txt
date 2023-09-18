@@ -1253,3 +1253,4 @@ Commit 1251 at 2023-09-15T10:22:27: Implement new loss function for better conve
 Commit 1252 at 2023-09-15T18:12:41: Enhance visualization scripts
 Commit 1253 at 2023-09-18T10:17:02: Update documentation for model deployment
 Commit 1254 at 2023-09-18T12:11:40: Update documentation for model deployment
+Commit 1255 at 2023-09-18T12:26:13: Add unit tests for transformer layers
