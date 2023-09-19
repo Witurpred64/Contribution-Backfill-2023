@@ -1261,3 +1261,4 @@ Commit 1259 at 2023-09-18T17:56:02: Integrate WandB for experiment tracking
 Commit 1260 at 2023-09-18T18:10:28: Optimize GPU memory usage
 Commit 1261 at 2023-09-18T19:45:31: Add unit tests for transformer layers
 Commit 1262 at 2023-09-18T20:02:21: Improve logging in training loop
+Commit 1263 at 2023-09-18T20:12:14: Optimize GPU memory usage
