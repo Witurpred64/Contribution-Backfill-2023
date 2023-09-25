@@ -1299,3 +1299,4 @@ Commit 1297 at 2023-09-25T11:46:47: Implement new loss function for better conve
 Commit 1298 at 2023-09-25T12:05:23: Update documentation for model deployment
 Commit 1299 at 2023-09-25T13:17:48: Optimize GPU memory usage
 Commit 1300 at 2023-09-25T13:24:57: Optimize GPU memory usage
+Commit 1301 at 2023-09-25T17:17:39: Add support for multi-GPU training
