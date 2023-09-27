@@ -1303,3 +1303,4 @@ Commit 1301 at 2023-09-25T17:17:39: Add support for multi-GPU training
 Commit 1302 at 2023-09-25T19:45:22: Update README with performance benchmarks
 Commit 1303 at 2023-09-25T20:44:56: Update README with performance benchmarks
 Commit 1304 at 2023-09-25T21:09:38: Implement new loss function for better convergence
+Commit 1305 at 2023-09-27T09:19:40: Clean up notebook experiments
