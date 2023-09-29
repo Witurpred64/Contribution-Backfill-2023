@@ -1321,3 +1321,4 @@ Commit 1319 at 2023-09-29T11:12:00: Update README with performance benchmarks
 Commit 1320 at 2023-09-29T11:19:15: Add support for multi-GPU training
 Commit 1321 at 2023-09-29T13:14:16: Fix edge case in data preprocessing
 Commit 1322 at 2023-09-29T14:10:02: Update README with performance benchmarks
+Commit 1323 at 2023-09-29T14:58:08: Update requirements for PyTorch compatibility
