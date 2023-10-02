@@ -1334,3 +1334,4 @@ Commit 1332 at 2023-10-02T12:39:48: Implement new loss function for better conve
 Commit 1333 at 2023-10-02T13:47:37: Clean up notebook experiments
 Commit 1334 at 2023-10-02T13:59:20: Update README with performance benchmarks
 Commit 1335 at 2023-10-02T14:07:41: Update documentation for model deployment
+Commit 1336 at 2023-10-02T14:26:13: Integrate WandB for experiment tracking
