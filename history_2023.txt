@@ -1335,3 +1335,4 @@ Commit 1333 at 2023-10-02T13:47:37: Clean up notebook experiments
 Commit 1334 at 2023-10-02T13:59:20: Update README with performance benchmarks
 Commit 1335 at 2023-10-02T14:07:41: Update documentation for model deployment
 Commit 1336 at 2023-10-02T14:26:13: Integrate WandB for experiment tracking
+Commit 1337 at 2023-10-02T14:38:57: Update requirements for PyTorch compatibility
