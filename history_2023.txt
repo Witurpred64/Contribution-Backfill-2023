@@ -1355,3 +1355,4 @@ Commit 1353 at 2023-10-03T20:29:06: Update documentation for model deployment
 Commit 1354 at 2023-10-04T09:48:45: Update requirements for PyTorch compatibility
 Commit 1355 at 2023-10-04T10:26:02: Fix bias in dataset sampling
 Commit 1356 at 2023-10-04T12:37:14: Clean up notebook experiments
+Commit 1357 at 2023-10-04T12:58:37: Update documentation for model deployment
