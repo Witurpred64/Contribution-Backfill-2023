@@ -1364,3 +1364,4 @@ Commit 1362 at 2023-10-04T19:46:16: Implement new loss function for better conve
 Commit 1363 at 2023-10-04T19:50:46: Optimize GPU memory usage
 Commit 1364 at 2023-10-04T19:55:12: Add unit tests for transformer layers
 Commit 1365 at 2023-10-04T21:24:53: Optimize GPU memory usage
+Commit 1366 at 2023-10-04T21:42:51: Update README with performance benchmarks
