@@ -1403,3 +1403,4 @@ Commit 1401 at 2023-10-10T11:48:23: Clean up notebook experiments
 Commit 1402 at 2023-10-10T12:13:09: Optimize GPU memory usage
 Commit 1403 at 2023-10-10T12:40:39: Clean up notebook experiments
 Commit 1404 at 2023-10-10T14:22:13: Add support for multi-GPU training
+Commit 1405 at 2023-10-10T16:11:09: Integrate WandB for experiment tracking
