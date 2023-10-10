@@ -1394,3 +1394,4 @@ Commit 1392 at 2023-10-09T17:31:44: Add support for multi-GPU training
 Commit 1393 at 2023-10-09T18:07:49: Fix edge case in data preprocessing
 Commit 1394 at 2023-10-09T18:23:08: Clean up notebook experiments
 Commit 1395 at 2023-10-10T09:05:48: Optimize inference latency
+Commit 1396 at 2023-10-10T09:50:49: Fix edge case in data preprocessing
