@@ -1407,3 +1407,4 @@ Commit 1405 at 2023-10-10T16:11:09: Integrate WandB for experiment tracking
 Commit 1406 at 2023-10-10T18:04:07: Implement new loss function for better convergence
 Commit 1407 at 2023-10-10T18:37:52: Update README with performance benchmarks
 Commit 1408 at 2023-10-10T20:05:44: Optimize GPU memory usage
+Commit 1409 at 2023-10-10T21:22:49: Add unit tests for transformer layers
