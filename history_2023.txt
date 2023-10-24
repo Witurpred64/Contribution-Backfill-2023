@@ -1491,3 +1491,4 @@ Commit 1489 at 2023-10-24T11:46:27: Refactor neural network architecture for eff
 Commit 1490 at 2023-10-24T12:37:49: Improve logging in training loop
 Commit 1491 at 2023-10-24T12:53:10: Enhance visualization scripts
 Commit 1492 at 2023-10-24T14:24:29: Improve logging in training loop
+Commit 1493 at 2023-10-24T15:56:47: Add unit tests for transformer layers
