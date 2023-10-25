@@ -1504,3 +1504,4 @@ Commit 1502 at 2023-10-25T11:50:32: Clean up notebook experiments
 Commit 1503 at 2023-10-25T13:19:03: Fix bias in dataset sampling
 Commit 1504 at 2023-10-25T15:43:45: Add support for multi-GPU training
 Commit 1505 at 2023-10-25T16:02:46: Optimize inference latency
+Commit 1506 at 2023-10-25T16:51:11: Integrate WandB for experiment tracking
