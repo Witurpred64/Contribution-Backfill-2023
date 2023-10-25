@@ -1501,3 +1501,4 @@ Commit 1499 at 2023-10-25T09:37:55: Enhance visualization scripts
 Commit 1500 at 2023-10-25T09:53:53: Refactor neural network architecture for efficiency
 Commit 1501 at 2023-10-25T10:41:32: Fix edge case in data preprocessing
 Commit 1502 at 2023-10-25T11:50:32: Clean up notebook experiments
+Commit 1503 at 2023-10-25T13:19:03: Fix bias in dataset sampling
