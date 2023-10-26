@@ -1511,3 +1511,4 @@ Commit 1509 at 2023-10-25T18:15:40: Fix bias in dataset sampling
 Commit 1510 at 2023-10-25T19:31:56: Update requirements for PyTorch compatibility
 Commit 1511 at 2023-10-25T20:04:35: Integrate WandB for experiment tracking
 Commit 1512 at 2023-10-25T20:16:42: Improve logging in training loop
+Commit 1513 at 2023-10-26T09:45:07: Update README with performance benchmarks
