@@ -1538,3 +1538,4 @@ Commit 1536 at 2023-10-31T12:19:00: Optimize inference latency
 Commit 1537 at 2023-10-31T12:40:55: Enhance visualization scripts
 Commit 1538 at 2023-10-31T14:27:58: Improve logging in training loop
 Commit 1539 at 2023-10-31T17:04:05: Integrate WandB for experiment tracking
+Commit 1540 at 2023-10-31T18:14:11: Fix bias in dataset sampling
