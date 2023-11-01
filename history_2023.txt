@@ -1542,3 +1542,4 @@ Commit 1540 at 2023-10-31T18:14:11: Fix bias in dataset sampling
 Commit 1541 at 2023-10-31T18:37:28: Add support for multi-GPU training
 Commit 1542 at 2023-10-31T19:15:53: Integrate WandB for experiment tracking
 Commit 1543 at 2023-10-31T19:49:14: Update README with performance benchmarks
+Commit 1544 at 2023-10-31T20:28:29: Update documentation for model deployment
