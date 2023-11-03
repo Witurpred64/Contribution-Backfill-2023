@@ -1554,3 +1554,4 @@ Commit 1552 at 2023-11-01T19:52:47: Fix edge case in data preprocessing
 Commit 1553 at 2023-11-01T20:29:17: Integrate WandB for experiment tracking
 Commit 1554 at 2023-11-01T20:56:21: Fix edge case in data preprocessing
 Commit 1555 at 2023-11-02T21:40:25: Integrate WandB for experiment tracking
+Commit 1556 at 2023-11-03T12:55:46: Update documentation for model deployment
