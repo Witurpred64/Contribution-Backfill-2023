@@ -1569,3 +1569,4 @@ Commit 1567 at 2023-11-06T14:25:46: Implement new loss function for better conve
 Commit 1568 at 2023-11-06T14:43:38: Update documentation for model deployment
 Commit 1569 at 2023-11-06T17:25:54: Update requirements for PyTorch compatibility
 Commit 1570 at 2023-11-06T18:23:45: Clean up notebook experiments
+Commit 1571 at 2023-11-06T18:29:39: Add unit tests for transformer layers
