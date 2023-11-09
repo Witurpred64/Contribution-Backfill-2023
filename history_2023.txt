@@ -1586,3 +1586,4 @@ Commit 1584 at 2023-11-08T15:37:20: Improve logging in training loop
 Commit 1585 at 2023-11-08T16:25:40: Implement new loss function for better convergence
 Commit 1586 at 2023-11-08T17:55:35: Integrate WandB for experiment tracking
 Commit 1587 at 2023-11-08T18:49:36: Optimize inference latency
+Commit 1588 at 2023-11-08T21:55:14: Add unit tests for transformer layers
