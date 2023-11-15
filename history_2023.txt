@@ -1607,3 +1607,4 @@ Commit 1605 at 2023-11-14T18:31:21: Enhance visualization scripts
 Commit 1606 at 2023-11-14T19:23:45: Update requirements for PyTorch compatibility
 Commit 1607 at 2023-11-15T11:50:09: Clean up notebook experiments
 Commit 1608 at 2023-11-15T12:00:05: Improve logging in training loop
+Commit 1609 at 2023-11-15T13:12:26: Add unit tests for transformer layers
