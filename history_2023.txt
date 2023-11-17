@@ -1628,3 +1628,4 @@ Commit 1626 at 2023-11-16T14:21:57: Enhance visualization scripts
 Commit 1627 at 2023-11-16T16:05:05: Clean up notebook experiments
 Commit 1628 at 2023-11-16T17:59:54: Update README with performance benchmarks
 Commit 1629 at 2023-11-16T18:27:17: Add unit tests for transformer layers
+Commit 1630 at 2023-11-16T20:17:32: Update requirements for PyTorch compatibility
