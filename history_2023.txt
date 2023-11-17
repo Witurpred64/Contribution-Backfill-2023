@@ -1634,3 +1634,4 @@ Commit 1632 at 2023-11-17T09:14:55: Optimize GPU memory usage
 Commit 1633 at 2023-11-17T10:26:03: Optimize inference latency
 Commit 1634 at 2023-11-17T10:47:13: Clean up notebook experiments
 Commit 1635 at 2023-11-17T12:07:13: Improve logging in training loop
+Commit 1636 at 2023-11-17T13:25:58: Add support for multi-GPU training
