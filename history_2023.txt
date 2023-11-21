@@ -1653,3 +1653,4 @@ Commit 1651 at 2023-11-20T13:28:45: Improve logging in training loop
 Commit 1652 at 2023-11-20T16:26:42: Update README with performance benchmarks
 Commit 1653 at 2023-11-20T19:20:04: Implement new loss function for better convergence
 Commit 1654 at 2023-11-20T20:03:32: Update README with performance benchmarks
+Commit 1655 at 2023-11-20T21:37:46: Update requirements for PyTorch compatibility
