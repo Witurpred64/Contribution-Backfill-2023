@@ -1663,3 +1663,4 @@ Commit 1661 at 2023-11-22T14:28:38: Clean up notebook experiments
 Commit 1662 at 2023-11-22T15:25:14: Clean up notebook experiments
 Commit 1663 at 2023-11-22T16:56:47: Fix bias in dataset sampling
 Commit 1664 at 2023-11-22T16:58:49: Integrate WandB for experiment tracking
+Commit 1665 at 2023-11-22T17:14:03: Improve logging in training loop
