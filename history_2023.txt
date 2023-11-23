@@ -1668,3 +1668,4 @@ Commit 1666 at 2023-11-22T19:33:03: Optimize inference latency
 Commit 1667 at 2023-11-22T19:56:12: Clean up notebook experiments
 Commit 1668 at 2023-11-22T20:49:26: Add support for multi-GPU training
 Commit 1669 at 2023-11-22T21:02:09: Update documentation for model deployment
+Commit 1670 at 2023-11-22T21:05:24: Update documentation for model deployment
