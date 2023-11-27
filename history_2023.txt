@@ -1687,3 +1687,4 @@ Commit 1685 at 2023-11-27T14:17:38: Optimize GPU memory usage
 Commit 1686 at 2023-11-27T14:28:20: Add unit tests for transformer layers
 Commit 1687 at 2023-11-27T14:55:25: Add unit tests for transformer layers
 Commit 1688 at 2023-11-27T15:22:08: Improve logging in training loop
+Commit 1689 at 2023-11-27T18:58:05: Update requirements for PyTorch compatibility
