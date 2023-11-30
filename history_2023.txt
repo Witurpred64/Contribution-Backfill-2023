@@ -1699,3 +1699,4 @@ Commit 1697 at 2023-11-29T16:02:21: Integrate WandB for experiment tracking
 Commit 1698 at 2023-11-29T18:19:39: Fix edge case in data preprocessing
 Commit 1699 at 2023-11-29T19:04:39: Optimize GPU memory usage
 Commit 1700 at 2023-11-29T19:40:48: Refactor neural network architecture for efficiency
+Commit 1701 at 2023-11-29T20:22:49: Update README with performance benchmarks
