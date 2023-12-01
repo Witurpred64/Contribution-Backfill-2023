@@ -1703,3 +1703,4 @@ Commit 1701 at 2023-11-29T20:22:49: Update README with performance benchmarks
 Commit 1702 at 2023-12-01T09:22:13: Integrate WandB for experiment tracking
 Commit 1703 at 2023-12-01T12:36:33: Add unit tests for transformer layers
 Commit 1704 at 2023-12-01T14:44:56: Add unit tests for transformer layers
+Commit 1705 at 2023-12-01T15:29:24: Integrate WandB for experiment tracking
