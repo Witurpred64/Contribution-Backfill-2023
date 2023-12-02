@@ -1705,3 +1705,4 @@ Commit 1703 at 2023-12-01T12:36:33: Add unit tests for transformer layers
 Commit 1704 at 2023-12-01T14:44:56: Add unit tests for transformer layers
 Commit 1705 at 2023-12-01T15:29:24: Integrate WandB for experiment tracking
 Commit 1706 at 2023-12-01T18:23:22: Update requirements for PyTorch compatibility
+Commit 1707 at 2023-12-01T19:53:42: Add support for multi-GPU training
