@@ -1710,3 +1710,4 @@ Commit 1708 at 2023-12-04T09:20:13: Implement new loss function for better conve
 Commit 1709 at 2023-12-04T09:29:37: Implement new loss function for better convergence
 Commit 1710 at 2023-12-04T12:26:04: Improve logging in training loop
 Commit 1711 at 2023-12-04T14:52:37: Add support for multi-GPU training
+Commit 1712 at 2023-12-04T16:28:29: Integrate WandB for experiment tracking
