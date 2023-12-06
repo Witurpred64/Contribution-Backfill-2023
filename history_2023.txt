@@ -1726,3 +1726,4 @@ Commit 1724 at 2023-12-05T21:09:30: Clean up notebook experiments
 Commit 1725 at 2023-12-06T09:17:06: Optimize inference latency
 Commit 1726 at 2023-12-06T11:14:01: Improve logging in training loop
 Commit 1727 at 2023-12-06T11:59:00: Enhance visualization scripts
+Commit 1728 at 2023-12-06T17:05:24: Update documentation for model deployment
