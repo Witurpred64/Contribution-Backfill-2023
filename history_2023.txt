@@ -1734,3 +1734,4 @@ Commit 1732 at 2023-12-08T09:44:12: Refactor neural network architecture for eff
 Commit 1733 at 2023-12-08T12:14:50: Improve logging in training loop
 Commit 1734 at 2023-12-08T12:20:21: Fix bias in dataset sampling
 Commit 1735 at 2023-12-08T15:09:43: Clean up notebook experiments
+Commit 1736 at 2023-12-08T15:50:50: Clean up notebook experiments
