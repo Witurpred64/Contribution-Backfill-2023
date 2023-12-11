@@ -1741,3 +1741,4 @@ Commit 1739 at 2023-12-08T19:19:40: Improve logging in training loop
 Commit 1740 at 2023-12-08T19:45:08: Integrate WandB for experiment tracking
 Commit 1741 at 2023-12-11T12:32:52: Integrate WandB for experiment tracking
 Commit 1742 at 2023-12-11T17:32:19: Enhance visualization scripts
+Commit 1743 at 2023-12-11T17:43:54: Optimize GPU memory usage
