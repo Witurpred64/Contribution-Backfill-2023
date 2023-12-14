@@ -1759,3 +1759,4 @@ Commit 1757 at 2023-12-14T15:13:24: Clean up notebook experiments
 Commit 1758 at 2023-12-14T15:20:10: Add support for multi-GPU training
 Commit 1759 at 2023-12-14T16:25:03: Improve logging in training loop
 Commit 1760 at 2023-12-14T17:22:35: Integrate WandB for experiment tracking
+Commit 1761 at 2023-12-14T17:50:05: Optimize GPU memory usage
