@@ -1756,3 +1756,4 @@ Commit 1754 at 2023-12-14T09:55:21: Add unit tests for transformer layers
 Commit 1755 at 2023-12-14T12:00:32: Update requirements for PyTorch compatibility
 Commit 1756 at 2023-12-14T15:00:32: Optimize inference latency
 Commit 1757 at 2023-12-14T15:13:24: Clean up notebook experiments
+Commit 1758 at 2023-12-14T15:20:10: Add support for multi-GPU training
