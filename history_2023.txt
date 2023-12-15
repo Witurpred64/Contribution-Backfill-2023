@@ -1764,3 +1764,4 @@ Commit 1762 at 2023-12-14T17:51:58: Fix bias in dataset sampling
 Commit 1763 at 2023-12-14T20:56:49: Improve logging in training loop
 Commit 1764 at 2023-12-14T21:45:39: Add support for multi-GPU training
 Commit 1765 at 2023-12-14T21:58:08: Implement new loss function for better convergence
+Commit 1766 at 2023-12-15T09:09:48: Update requirements for PyTorch compatibility
