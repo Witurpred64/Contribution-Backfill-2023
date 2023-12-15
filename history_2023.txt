@@ -1761,3 +1761,4 @@ Commit 1759 at 2023-12-14T16:25:03: Improve logging in training loop
 Commit 1760 at 2023-12-14T17:22:35: Integrate WandB for experiment tracking
 Commit 1761 at 2023-12-14T17:50:05: Optimize GPU memory usage
 Commit 1762 at 2023-12-14T17:51:58: Fix bias in dataset sampling
+Commit 1763 at 2023-12-14T20:56:49: Improve logging in training loop
