@@ -1773,3 +1773,4 @@ Commit 1771 at 2023-12-15T21:04:43: Optimize inference latency
 Commit 1772 at 2023-12-19T09:56:50: Optimize inference latency
 Commit 1773 at 2023-12-19T12:40:42: Optimize GPU memory usage
 Commit 1774 at 2023-12-19T16:41:16: Optimize GPU memory usage
+Commit 1775 at 2023-12-19T16:54:08: Update README with performance benchmarks
