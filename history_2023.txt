@@ -1771,3 +1771,4 @@ Commit 1769 at 2023-12-15T15:46:19: Implement new loss function for better conve
 Commit 1770 at 2023-12-15T17:30:44: Integrate WandB for experiment tracking
 Commit 1771 at 2023-12-15T21:04:43: Optimize inference latency
 Commit 1772 at 2023-12-19T09:56:50: Optimize inference latency
+Commit 1773 at 2023-12-19T12:40:42: Optimize GPU memory usage
