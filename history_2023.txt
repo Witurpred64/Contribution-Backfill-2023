@@ -1775,3 +1775,4 @@ Commit 1773 at 2023-12-19T12:40:42: Optimize GPU memory usage
 Commit 1774 at 2023-12-19T16:41:16: Optimize GPU memory usage
 Commit 1775 at 2023-12-19T16:54:08: Update README with performance benchmarks
 Commit 1776 at 2023-12-19T18:42:55: Fix bias in dataset sampling
+Commit 1777 at 2023-12-19T19:27:28: Add support for multi-GPU training
