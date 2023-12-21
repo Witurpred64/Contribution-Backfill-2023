@@ -1790,3 +1790,4 @@ Commit 1788 at 2023-12-20T19:44:30: Update README with performance benchmarks
 Commit 1789 at 2023-12-20T19:47:45: Update documentation for model deployment
 Commit 1790 at 2023-12-20T20:07:05: Update README with performance benchmarks
 Commit 1791 at 2023-12-21T11:56:52: Update requirements for PyTorch compatibility
+Commit 1792 at 2023-12-21T14:21:38: Update documentation for model deployment
