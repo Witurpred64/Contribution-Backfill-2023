@@ -1787,3 +1787,4 @@ Commit 1785 at 2023-12-20T13:27:40: Clean up notebook experiments
 Commit 1786 at 2023-12-20T13:39:48: Clean up notebook experiments
 Commit 1787 at 2023-12-20T17:00:43: Optimize inference latency
 Commit 1788 at 2023-12-20T19:44:30: Update README with performance benchmarks
+Commit 1789 at 2023-12-20T19:47:45: Update documentation for model deployment
