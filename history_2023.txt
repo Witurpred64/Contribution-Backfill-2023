@@ -1805,3 +1805,4 @@ Commit 1803 at 2023-12-27T11:34:14: Implement new loss function for better conve
 Commit 1804 at 2023-12-27T13:24:12: Integrate WandB for experiment tracking
 Commit 1805 at 2023-12-27T14:07:37: Implement new loss function for better convergence
 Commit 1806 at 2023-12-27T14:31:00: Add unit tests for transformer layers
+Commit 1807 at 2023-12-27T14:43:18: Integrate WandB for experiment tracking
